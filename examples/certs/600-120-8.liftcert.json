@@ -1,0 +1,126 @@
+{
+ "name": "[[600,120,8]]",
+ "d": 8,
+ "d_exact": true,
+ "d_lower": 8,
+ "solver": "HiGHS via scipy 1.18.1 optimize.milp (liftcert)",
+ "encoding": "MILP: H x = 2s, L x = 2t + y, sum y >= 1, sum x <= W",
+ "symmetry": true,
+ "logical_classes": 120,
+ "sides": {
+  "X": {
+   "value": 8,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 88.6509,
+   "proved_min": 8,
+   "witness": [
+    89,
+    147,
+    191,
+    212,
+    226,
+    265,
+    456,
+    593
+   ],
+   "ladder": [
+    {
+     "W": 1,
+     "status": "UNSAT",
+     "secs": 0.2589
+    },
+    {
+     "W": 2,
+     "status": "UNSAT",
+     "secs": 0.4766
+    },
+    {
+     "W": 3,
+     "status": "UNSAT",
+     "secs": 0.5059
+    },
+    {
+     "W": 4,
+     "status": "UNSAT",
+     "secs": 2.6709
+    },
+    {
+     "W": 5,
+     "status": "UNSAT",
+     "secs": 7.868
+    },
+    {
+     "W": 6,
+     "status": "UNSAT",
+     "secs": 19.9192
+    },
+    {
+     "W": 7,
+     "status": "UNSAT",
+     "secs": 56.9514
+    }
+   ],
+   "note": ""
+  },
+  "Z": {
+   "value": 8,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 364.6043,
+   "proved_min": 8,
+   "witness": [
+    45,
+    72,
+    98,
+    156,
+    280,
+    309,
+    407,
+    437
+   ],
+   "ladder": [
+    {
+     "W": 1,
+     "status": "UNSAT",
+     "secs": 0.8312
+    },
+    {
+     "W": 2,
+     "status": "UNSAT",
+     "secs": 3.6416
+    },
+    {
+     "W": 3,
+     "status": "UNSAT",
+     "secs": 3.2025
+    },
+    {
+     "W": 4,
+     "status": "UNSAT",
+     "secs": 11.115
+    },
+    {
+     "W": 5,
+     "status": "UNSAT",
+     "secs": 36.4778
+    },
+    {
+     "W": 6,
+     "status": "UNSAT",
+     "secs": 136.8029
+    },
+    {
+     "W": 7,
+     "status": "UNSAT",
+     "secs": 172.5334
+    }
+   ],
+   "note": ""
+  }
+ },
+ "verification": {
+  "level": "solver",
+  "note": "HiGHS reported infeasibility for every rung listed; no proof log. Search split into cyclic-orbit cases (one fixed representative per orbit). To file on the challenge board add the board's checks_sha256 with its own tooling."
+ }
+}

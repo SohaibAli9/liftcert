@@ -1,0 +1,38 @@
+[project]
+name = "liftcert"
+version = "0.1.0"
+description = "Recover, relift and certify cyclic-lift (quasi-cyclic) CSS qLDPC codes"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sohaib Ali" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+]
+keywords = ["quantum error correction", "qLDPC", "CSS codes", "code distance", "lifted product"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.scripts]
+liftcert = "liftcert.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/liftcert"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
